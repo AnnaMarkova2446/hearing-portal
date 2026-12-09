@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Структура информационно-аналитического портала</title>
+  <desc id="desc">Главная страница связана с пятью разделами: нарушения слуха, причины нарушений слуха, диагностика, лечение и реабилитация. Между разделами предусмотрена навигация через общее меню.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #223247; }
+      .heading { font-size: 30px; font-weight: 700; }
+      .sub { font-size: 17px; fill: #52657b; }
+      .main-label { font-size: 22px; font-weight: 700; fill: #ffffff; }
+      .node-label { font-size: 18px; font-weight: 700; }
+      .node-sub { font-size: 15px; fill: #50617a; }
+      .footer { font-size: 17px; fill: #3b5674; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1100" height="620" rx="24" fill="#f7faff" />
+  <text class="heading" x="550" y="60" text-anchor="middle">Структура портала о восстановлении слуха</text>
+  <text class="sub" x="550" y="93" text-anchor="middle">Основные разделы и схема навигации</text>
+  <rect x="382" y="126" width="336" height="83" rx="16" fill="#2865a2" />
+  <text class="main-label" x="550" y="160" text-anchor="middle">Главная страница</text>
+  <text x="550" y="185" text-anchor="middle" style="font-size:15px;fill:#dcecff;">index.html</text>
+
+  <path d="M550 209 V256 M108 256 H992 M108 256 V303 M329 256 V303 M550 256 V303 M771 256 V303 M992 256 V303" fill="none" stroke="#6e95c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="550" cy="256" r="6" fill="#2865a2" />
+
+  <g>
+    <rect x="14" y="303" width="188" height="122" rx="14" fill="#ffffff" stroke="#a8c0dc" stroke-width="2" />
+    <rect x="235" y="303" width="188" height="122" rx="14" fill="#ffffff" stroke="#a8c0dc" stroke-width="2" />
+    <rect x="456" y="303" width="188" height="122" rx="14" fill="#ffffff" stroke="#a8c0dc" stroke-width="2" />
+    <rect x="677" y="303" width="188" height="122" rx="14" fill="#ffffff" stroke="#a8c0dc" stroke-width="2" />
+    <rect x="898" y="303" width="188" height="122" rx="14" fill="#ffffff" stroke="#a8c0dc" stroke-width="2" />
+  </g>
+  <text class="node-label" x="108" y="341" text-anchor="middle">Нарушения</text>
+  <text class="node-label" x="108" y="364" text-anchor="middle">слуха</text>
+  <text class="node-sub" x="108" y="398" text-anchor="middle">Виды нарушений</text>
+
+  <text class="node-label" x="329" y="341" text-anchor="middle">Причины</text>
+  <text class="node-label" x="329" y="364" text-anchor="middle">нарушений слуха</text>
+  <text class="node-sub" x="329" y="398" text-anchor="middle">Факторы снижения</text>
+
+  <text class="node-label" x="550" y="354" text-anchor="middle">Диагностика</text>
+  <text class="node-sub" x="550" y="398" text-anchor="middle">Обследование слуха</text>
+
+  <text class="node-label" x="771" y="354" text-anchor="middle">Лечение</text>
+  <text class="node-sub" x="771" y="398" text-anchor="middle">Коррекция слуха</text>
+
+  <text class="node-label" x="992" y="354" text-anchor="middle">Реабилитация</text>
+  <text class="node-sub" x="992" y="398" text-anchor="middle">Восстановление</text>
+
+  <rect x="85" y="472" width="930" height="94" rx="16" fill="#e8f1fb" />
+  <text class="footer" x="550" y="510" text-anchor="middle" font-weight="700">Общее меню навигации</text>
+  <text class="footer" x="550" y="537" text-anchor="middle">С каждой страницы предусмотрен переход на главную и в другие разделы.</text>
+</svg>
